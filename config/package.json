@@ -10,7 +10,7 @@
     "dev": "tsx server.ts"
   },
   "dependencies": {
-    "ws": "^8.20.1"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
